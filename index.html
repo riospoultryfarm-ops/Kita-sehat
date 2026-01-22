@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KITA SEHAT</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#16a34a">
+<style>
+body{font-family:Arial;background:#f3f4f6;padding:16px}
+h1{color:#16a34a}
+.card{background:#fff;padding:16px;border-radius:12px;margin-bottom:12px}
+</style>
+</head>
+<body>
+<h1>KITA SEHAT</h1>
+<div class="card">Edukasi kesehatan offline</div>
+<script>
+if('serviceWorker'in navigator){navigator.serviceWorker.register('sw.js');}
+</script>
+</body>
+</html>
